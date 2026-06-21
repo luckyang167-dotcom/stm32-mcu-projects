@@ -1,0 +1,28 @@
+# Keil MDK build outputs
+Objects/
+Listings/
+DebugConfig/
+*.uvguix.*
+*.uvoptx
+*.dep
+
+# Build artifacts
+*.o
+*.d
+*.crf
+*.axf
+*.htm
+*.lnp
+*.sct
+*.map
+*.lst
+*.dbgconf
+
+# IDE
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
